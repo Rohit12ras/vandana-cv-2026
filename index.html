@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vandana Thakur - US Mortgage Underwriting Specialist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 3px solid #667eea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .summary {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+            font-size: 1.05em;
+            line-height: 1.8;
+        }
+
+        .competencies {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        .competencies strong {
+            color: #667eea;
+        }
+
+        .job {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 6px;
+            border-left: 4px solid #764ba2;
+        }
+
+        .job-header {
+            margin-bottom: 15px;
+        }
+
+        .job-title {
+            font-size: 1.3em;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .job-company {
+            font-size: 1.1em;
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .job-date {
+            color: #666;
+            font-style: italic;
+            font-size: 0.95em;
+        }
+
+        .job-subsection {
+            margin-top: 15px;
+            margin-bottom: 12px;
+        }
+
+        .job-subsection-title {
+            font-weight: 600;
+            color: #764ba2;
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+
+        .job ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .job li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .achievement {
+            background: #fff3cd;
+            padding: 12px;
+            border-radius: 4px;
+            margin-top: 12px;
+            border-left: 4px solid #ffc107;
+        }
+
+        .achievement strong {
+            color: #856404;
+        }
+
+        .education-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            border-left: 4px solid #667eea;
+        }
+
+        .degree {
+            font-size: 1.15em;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .institution {
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 3px;
+        }
+
+        .edu-note {
+            font-style: italic;
+            color: #666;
+            font-size: 0.95em;
+            margin-top: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 18px;
+            border-radius: 6px;
+            border-top: 3px solid #667eea;
+        }
+
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .skill-category li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .skill-category li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .career-break {
+            background: #e7f3ff;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #2196F3;
+        }
+
+        .career-break h4 {
+            color: #1976D2;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .career-break ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .additional-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .info-item {
+            padding: 10px;
+        }
+
+        .info-item strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .print-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-size: 1em;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            transition: all 0.3s;
+            z-index: 1000;
+        }
+
+        .print-button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(118, 75, 162, 0.4);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .print-button {
+                display: none;
+            }
+
+            .job {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .print-button {
+                bottom: 15px;
+                right: 15px;
+                padding: 12px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>VANDANA THAKUR</h1>
+            <div class="contact-info">
+                <span>📧 vandanathakur005@gmail.com</span>
+                <span>📱 +91 9866741444</span>
+                <span>📍 Hyderabad, India</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="summary">
+                    Senior US Mortgage Underwriting Specialist with <strong>9+ years of hands-on experience</strong> in live US mortgage operations, bringing deep expertise in underwriting analytics, risk assessment, and compliance management. Recently enhanced qualifications with MSc in International Business Management (2022) from Brunel University London. Proven track record supporting <strong>JP Morgan Chase</strong> as a third-party vendor, with comprehensive knowledge of AUS systems, credit analysis, regulatory compliance (Fannie Mae, Freddie Mac, FHA, VA), and end-to-end loan processing. Ready to leverage extensive domain expertise and fresh perspective to drive operational excellence in Hyderabad's growing financial services sector.
+                </div>
+                <div class="competencies">
+                    <strong>Core Competencies:</strong> Live Mortgage Underwriting | Risk Analysis & Credit Assessment | Regulatory Compliance | Process Optimization | Quality Control | Team Collaboration | Vendor Management
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Professional Experience</h2>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">US Mortgage Specialist / Underwriting Analyst</div>
+                        <div class="job-company">Cutronas Financial Services Ltd. (JP Morgan Chase – US Mortgage)</div>
+                        <div class="job-date">Hyderabad, India | May 2020 – January 2026</div>
+                    </div>
+
+                    <div class="job-subsection">
+                        <div class="job-subsection-title">Live Underwriting & Risk Assessment:</div>
+                        <ul>
+                            <li>Executed live US mortgage underwriting for active residential loan pipelines, making real-time underwriting decisions for purchase and refinance loans worth millions in aggregate value</li>
+                            <li>Analyzed borrower income, employment history, assets, liabilities, and credit reports to determine loan eligibility and assess risk exposure</li>
+                            <li>Evaluated credit profiles, DTI ratios, LTV/CLTV ratios, and compensating factors to support sound underwriting risk decisions</li>
+                            <li>Conducted comprehensive income calculations for salaried and self-employed borrowers using pay stubs, W-2s, tax returns (1040, Schedule C, K-1), and VOE documentation</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-subsection">
+                        <div class="job-subsection-title">Compliance & Quality Assurance:</div>
+                        <ul>
+                            <li>Supported underwriting for Conventional, FHA, and VA loans in strict compliance with Fannie Mae, Freddie Mac, FHA, and VA guidelines</li>
+                            <li>Reviewed appraisal reports, title documents, disclosures, and policy endorsements to ensure accuracy and regulatory compliance</li>
+                            <li>Conducted quality checks and pre-funding reviews to minimize defects, reduce rework, and prevent underwriting exceptions</li>
+                            <li>Ensured strict adherence to JP Morgan Chase underwriting standards, investor guidelines, and regulatory requirements</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-subsection">
+                        <div class="job-subsection-title">Process Management & Collaboration:</div>
+                        <ul>
+                            <li>Performed AUS analysis using Desktop Underwriter (DU) and Loan Prospector (LP), reviewed findings, and validated loan files met AUS conditions</li>
+                            <li>Identified and cleared underwriting conditions efficiently, collaborating with processors, underwriters, and internal teams to meet turn-around-time targets</li>
+                            <li>Managed high-volume pipelines while maintaining accuracy, compliance, and productivity benchmarks</li>
+                            <li>Documented underwriting decisions and updates clearly in loan systems and internal tracking tools</li>
+                            <li>Assisted in exception handling and re-submission of loans based on underwriter feedback</li>
+                            <li>Collaborated with cross-functional teams to resolve documentation discrepancies and policy exceptions</li>
+                            <li>Reviewed child support and alimony as income/liability in accordance with underwriting guidelines</li>
+                        </ul>
+                    </div>
+
+                    <div class="achievement">
+                        <strong>Key Achievement:</strong> Worked as third-party vendor supporting JP Morgan Chase US Live Mortgage Underwriting operations with consistent quality and compliance metrics
+                    </div>
+                </div>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">US Mortgage Specialist / Mortgage Underwriting Analyst</div>
+                        <div class="job-company">Wells Fargo</div>
+                        <div class="job-date">Hyderabad, India | January 2015 – April 2018</div>
+                    </div>
+                    <ul>
+                        <li>Supported US mortgage underwriting and loan processing operations for one of America's largest mortgage lenders</li>
+                        <li>Reviewed loan files in line with AUS findings and investor guidelines to ensure regulatory compliance</li>
+                        <li>Validated borrower income, employment, assets, liabilities, and credit documentation for accuracy and completeness</li>
+                        <li>Assisted underwriters with risk assessment and loan eligibility decisions</li>
+                        <li>Contributed to operational efficiency by maintaining quality standards and meeting processing timelines</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">Senior Financial Analyst – US Mortgage</div>
+                        <div class="job-company">Previous Employer</div>
+                        <div class="job-date">Hyderabad, India | February 2012 – December 2014</div>
+                    </div>
+                    <ul>
+                        <li>Supported underwriting operations and credit risk evaluation for US mortgage loan applications</li>
+                        <li>Analyzed borrower financial profiles to assess creditworthiness and risk exposure</li>
+                        <li>Assisted in the review and validation of financial documentation supporting underwriting decisions</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">Financial Analyst – US Mortgage</div>
+                        <div class="job-company">Previous Employer</div>
+                        <div class="job-date">Hyderabad, India | October 2010 – January 2012</div>
+                    </div>
+                    <ul>
+                        <li>Reviewed mortgage loan applications and supporting financial documentation</li>
+                        <li>Conducted financial analysis to support underwriting decisions and ensure compliance with lending guidelines</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Education</h2>
+
+                <div class="education-item">
+                    <div class="degree">Master of Science (MSc) – International Business Management</div>
+                    <div class="institution">Brunel University London, United Kingdom</div>
+                    <div class="job-date">2022</div>
+                    <div class="edu-note">Pursued advanced business education to complement domain expertise with global business perspective</div>
+                </div>
+
+                <div class="education-item">
+                    <div class="degree">Master of Business Administration (MBA) – Finance & Human Resources</div>
+                    <div class="institution">Osmania University, Hyderabad, India</div>
+                    <div class="job-date">2010</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Key Skills & Technical Competencies</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Domain Expertise</h4>
+                        <ul>
+                            <li>Live US Mortgage Underwriting (9+ years)</li>
+                            <li>Credit Risk Assessment & Analysis</li>
+                            <li>LTV / CLTV / DTI Ratio Analysis</li>
+                            <li>Child Support & Alimony Review</li>
+                            <li>Title Review & Endorsements</li>
+                            <li>Conventional, FHA & VA Loans</li>
+                            <li>Underwriting Conditions & Exception Handling</li>
+                            <li>Regulatory Compliance (Fannie Mae, Freddie Mac, FHA, VA)</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Technical Skills</h4>
+                        <ul>
+                            <li>Automated Underwriting System (AUS)</li>
+                            <li>Desktop Underwriter (DU)</li>
+                            <li>Loan Prospector (LP)</li>
+                            <li>Loan Origination Systems</li>
+                            <li>Income & Asset Documentation Analysis</li>
+                            <li>Quality Control & Pre-funding Review</li>
+                            <li>JP Morgan Chase Vendor Underwriting Support</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4>Professional Strengths</h4>
+                        <ul>
+                            <li>Strong analytical and problem-solving abilities</li>
+                            <li>Detail-oriented with commitment to accuracy</li>
+                            <li>Excellent collaboration and communication skills</li>
+                            <li>High-volume workload management</li>
+                            <li>Quick learner with adaptability</li>
+                            <li>Evolving guidelines and processes expertise</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Career Break & Continuous Learning</h2>
+                <div class="career-break">
+                    <h4>2018-2020 & 2022-2024: Career break for family commitments</h4>
+                    <p>During career breaks, remained engaged with industry developments and pursued advanced education:</p>
+                    <ul>
+                        <li>Completed MSc in International Business Management from Brunel University London (2022)</li>
+                        <li>Maintained awareness of evolving US mortgage regulations and underwriting guidelines</li>
+                        <li>Ready to re-engage with full commitment and bring refreshed perspective to mortgage operations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Additional Information</h2>
+                <div class="additional-info">
+                    <div class="info-item">
+                        <strong>Availability</strong>
+                        Immediate
+                    </div>
+                    <div class="info-item">
+                        <strong>Work Mode</strong>
+                        Open to office-based, hybrid, or remote opportunities
+                    </div>
+                    <div class="info-item">
+                        <strong>Preferred Industries</strong>
+                        Banking & Financial Services | Mortgage Operations | Risk & Compliance | BPO/KPO
+                    </div>
+                    <div class="info-item">
+                        <strong>Languages</strong>
+                        English (Fluent), Hindi (Fluent)
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 6px;">
+                <strong>References available upon request</strong>
+            </div>
+        </div>
+    </div>
+
+    <button class="print-button" onclick="window.print()">🖨️ Print / Save as PDF</button>
+</body>
+</html>
